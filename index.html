@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kehukone</title>
+<style>
+    body {
+        background-color: #ffe6f0; /* vaaleanpunainen tausta */
+        font-family: Arial, sans-serif;
+        text-align: center; /* keskittää tekstin */
+        margin-top: 100px; /* tyhjää yläreunaan */
+    }
+
+    h1 {
+        color: #d63384; /* sama väri kuin viestissä */
+    }
+
+    input {
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    button img {
+        width: 40px;
+        height: 40px;
+    }
+
+    #viesti {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #d63384;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+    <h1>Paina sydäntä</h1>
+
+    <input type="text" id="nimi" placeholder="Kirjoita nimesi">
+    <button onclick="annaKehu()">
+	 <img src="https://www.citypng.com/public/uploads/preview/red-heart-emoji-whatsapp-emoticon-love-704081694792379jskkg0tz5s.png?v=2025062003" alt="❤️">
+	 </button>
+
+    <p id="viesti"></p>
+
+    <script>
+       function annaKehu(){
+	const nimi=document.getElementById("nimi").value;
+	const kehut = [
+		"olet reipas!",
+		"olet niin ahkera tänään hei",
+		"olet niin taitava vau",
+		"sä niin pystyt siihen",
+		"sulla on hienot sukat ja varpaat",
+		"jos kysyttäisiin kuka on hienoin vastaisin SINÄ",
+		"jos voisin koodata suklaata sinun käteen nyt niin tekisin sen",
+		"tähän ei voi liittää kuvaa koska olet niin kaunis että tämä ohjelma menisi rikki BOOM",
+		"olet ansainnut heti horisontaalisen tiktoktauon",
+		"oot söpö kuin pikku bambi"
+		];
+	const satunnainen =  kehut[Math.floor(Math.random() * kehut.length)];
+   	 document.getElementById("viesti").innerText = nimi + ", " + satunnainen;
+	}	
+    </script>
+</body>
+</html>
